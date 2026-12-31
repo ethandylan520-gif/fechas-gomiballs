@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mis días ocupados. Gomiballs Park</title>
+<meta name="description" content="Tacha los días ocupados y manda los libres a quien pregunte.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FBBF24">
+<meta property="og:title" content="Mis días ocupados. Gomiballs Park">
+<meta property="og:description" content="Tacha los días ocupados y manda los libres a quien pregunte.">
+<meta property="og:image" content="https://ethandylan520-gif.github.io/fechas-gomiballs/portada.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--rotulo:"Rozha One",Georgia,serif}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding:18rem 0 7rem}
+body{font:400 1.125rem/1.45 "Hanken Grotesk","Segoe UI",system-ui,sans-serif;color:#0F2D6B;background:#FFFFFF}
+button,input,select,textarea{font:inherit;color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #0F2D6B;outline-offset:3px}
+.cabeza{background:#FBBF24;padding:1.100rem 1.100rem .5rem;text-align:center}
+.casa{font-weight:700;line-height:1.2}.casa small{display:block;font-weight:400;font-size:1rem}.muestra{display:inline-block;margin-top:.45rem;padding:.2rem .8rem;border:2px solid;border-radius:99px;font-size:1rem;line-height:1.2}
+h1{margin:.6rem 0 .4rem;font:400 clamp(2.300rem,10.500vw,4rem)/1.05 var(--rotulo);color:#0F2D6B;text-wrap:balance}
+.cabeza>p:last-child{max-width:25rem;margin:0 auto}
+.izq{display:contents}
+.escaparate{position:sticky;top:0;z-index:5;height:clamp(200px,32vh,262px);background:#FBBF24}
+.escaparate svg{display:block;width:100%;height:100%}
+form{padding:2rem 1.100rem 0;max-width:38rem;margin:0 auto}
+fieldset,.grupo{border:0;padding:0;margin:0 0 1.900rem;min-width:0}
+fieldset.dentro{margin:0 0 1.200rem}.ultimo,.campo.ultimo{margin-bottom:0!important}
+h2{margin:0 0 .8rem;font:400 1.500rem/1.15 var(--rotulo);color:#0F2D6B}
+legend,.etq{display:block;padding:0;margin-bottom:.5rem;font-weight:700}
+.fichas{display:flex;flex-wrap:wrap;gap:.55rem}
+.ficha{position:relative;display:block;max-width:100%;cursor:pointer}
+.ficha input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.ficha span{display:flex;align-items:center;gap:.45rem;min-height:3rem;padding:.4rem 1rem;border:2px solid #C5CCE0;border-radius:10px;background:#fff;line-height:1.2}
+.ficha small{color:#4C5877;font-size:1rem;white-space:nowrap}
+.ficha i{flex:none;width:1.300rem;height:1.300rem;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)}
+.ficha input:checked+span{border-color:#163D8A;background:#163D8A;color:#fff;font-weight:600}
+.ficha input:checked+span small{color:#fff}.ficha input:checked+span i{box-shadow:0 0 0 2px #fff}
+.ficha input:focus-visible+span{outline:3px solid #0F2D6B;outline-offset:3px}
+.campo{margin-bottom:1.300rem}
+.campo input,.campo select,.campo textarea{display:block;width:100%;min-height:3.200rem;padding:.6rem .9rem;border:2px solid #C5CCE0;border-radius:10px;background:#fff}
+.campo [aria-invalid=true]{border-color:#C4261D}
+.nota{margin-top:.4rem;color:#4C5877;font-size:1rem}
+.error{margin-top:.4rem;color:#C4261D;font-weight:700}
+.barra{position:sticky;bottom:0;z-index:4;display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:0 -1.100rem;padding:.7rem 1.100rem calc(.7rem + env(safe-area-inset-bottom));background:#FFFFFF;border-top:2px solid #C5CCE0}
+.barra output{display:block;font:400 1.900rem/1.1 var(--rotulo);white-space:nowrap}
+.barra small{display:block;font-size:.95rem;line-height:1.2;color:#4C5877}
+.boton{display:flex;align-items:center;justify-content:center;min-height:3.400rem;padding:.5rem 1.500rem;border:0;border-radius:10px;background:#163D8A;color:#fff;font-weight:700;text-align:center;text-decoration:none;cursor:pointer}
+.barra .boton{padding-inline:clamp(.9rem,4vw,1.500rem);white-space:nowrap}
+.boton.claro{background:none;color:#0F2D6B;border:2px solid #0F2D6B}
+dialog{width:min(100% - 1.600rem,32rem);max-height:calc(100dvh - 1.600rem);margin:auto;padding:1.500rem 1.200rem;border:0;border-radius:22px;background:#FFFFFF;color:inherit;overflow:auto}
+dialog::backdrop{background:rgba(20,20,30,.6)}
+dialog h2{margin-bottom:.3rem}
+.globo{margin:1rem 0 1.200rem;padding:.9rem 1rem;border-radius:4px 16px 16px;background:#DDF6CF;color:#1d2b18;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5}
+.acciones{display:grid;gap:.6rem}
+footer{padding:1.300rem 1.100rem 1.600rem;text-align:center;font-size:1rem;color:#4C5877}
+@media (max-height:520px){.escaparate,.barra{position:static}html{scroll-padding:1rem 0}}
+@media (min-width:960px){html{scroll-padding:2rem 0 7rem}.izq{position:fixed;left:0;top:0;bottom:0;width:46%;display:flex;flex-direction:column;background:#FBBF24}.cabeza{padding-top:1.600rem}h1{font-size:min(4.400vw,4rem)}.escaparate{position:relative;flex:1;min-height:0;height:auto;padding-bottom:1rem}.derecha{margin-left:46%}form{padding-top:3rem}.barra{margin:0;padding-inline:0}}
+@media (min-width:960px) and (max-height:520px){.izq{position:static;width:auto;display:block}.escaparate{height:320px}.derecha{margin-left:0}}
+body{font-size:1.150rem}h1,h2{letter-spacing:.005em}
+.cabeza>p:last-child{text-wrap:balance}
+.mes{display:flex;align-items:center;justify-content:space-between;background:#163D8A;color:#fff;border-radius:10px 10px 0 0;font:400 1.450rem/1 var(--rotulo)}.mes span::first-letter{text-transform:uppercase}.mes button{width:3.200rem;height:3.200rem;border:0;background:none;color:inherit;font-size:1.800rem;line-height:1;cursor:pointer}.mes button:disabled{opacity:.3;cursor:default}.mes :focus-visible{outline-color:#fff;outline-offset:-5px}
+.dias{display:grid;grid-template-columns:repeat(7,1fr);border:2px solid #163D8A;border-top:0;border-radius:0 0 10px 10px;overflow:hidden;text-align:center;background:#fff}
+.dias abbr{padding:.45rem 0 .2rem;color:#4C5877;font-size:1rem;font-weight:600;text-decoration:none}
+.dias>span{border-top:1px solid #C5CCE0}.dias button{position:relative;isolation:isolate;height:3.200rem;margin:0;padding:0;border:0;border-top:1px solid #C5CCE0;background:none;font:400 1.550rem/1 var(--rotulo);cursor:pointer}
+.dias .fiesta{color:#C4261D}
+.dias button:disabled{cursor:default}.dias .no{color:#8A90A3;font-family:inherit;font-size:1.100rem}
+.dias svg{position:absolute;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px);overflow:visible;pointer-events:none;z-index:-1}.dias svg path{fill:none;stroke:#7FA3E6;stroke-linecap:round}
+.dias .lleno{color:#7C8296}.dias .lleno svg path{stroke:#2B5FC7}.dias button[aria-pressed=true]{z-index:0}
+.dias button[aria-pressed=true]{background:#163D8A;color:#fff}.dias button[aria-pressed=true] svg path{stroke:#FBBF24}
+.dias button:focus-visible{outline-offset:-4px}
+.clave{display:flex;flex-wrap:wrap;gap:.3rem 1.200rem;margin-top:.6rem;font-size:1rem}.clave span{display:flex;align-items:center;gap:.45rem}.clave svg{width:1.500rem;height:1.500rem;border:1px solid #C5CCE0;background:#fff}.clave path{fill:none;stroke:#2B5FC7;stroke-width:9;stroke-linecap:round}
+.cabeza{padding-bottom:1.500rem}h1{font-size:clamp(2.100rem,9.500vw,3.400rem)!important}
+.panel{max-width:34rem;margin:0 auto;padding:1.800rem 1.100rem 0}.panel>section{margin-bottom:2.300rem}.panel form{padding:0;max-width:none}
+.fijo .boton{flex:1 1 auto;padding-inline:1rem}.fijo p{flex:1 0 100%}@media (max-height:520px){.fijo{position:static!important}}.fijo{position:sticky;bottom:0;z-index:4;display:flex;flex-wrap:wrap;gap:.5rem;margin:0 -1.100rem 2.300rem;padding:.8rem 1.100rem calc(.8rem + env(safe-area-inset-bottom));background:#fff;border-top:2px solid #C5CCE0}
+.texto{margin:.7rem 0;padding:.9rem 1rem;border:2px solid #C5CCE0;border-radius:10px;white-space:pre-wrap;line-height:1.5}
+#dicho{min-height:1.500rem;text-align:center;font-weight:700}
+</style>
+</head>
+<body>
+<main>
+<header class="cabeza">
+  <p class="casa">Gomiballs Park<small>parque de bolas en Elche</small><span class="muestra">Muestra</span></p>
+  <h1>Tacha los días ocupados</h1>
+  <p>Y manda los libres a quien te pregunte.</p>
+</header>
+<div class="panel">
+<form id="f" onsubmit="return false">
+  
+  <fieldset class="dentro"><legend>¿Qué tachas?</legend><div class="fichas"><label class="ficha"><input type="radio" name="que" value="0" checked><span>Todo el día</span></label><label class="ficha"><input type="radio" name="que" value="1"><span>Mañana</span></label><label class="ficha"><input type="radio" name="que" value="2"><span>Tarde</span></label></div></fieldset>
+  <div class="campo"><div class="mes"><button type="button" id="antes" aria-label="Mes anterior">‹</button><span id="mes" aria-live="polite"></span><button type="button" id="despues" aria-label="Mes siguiente">›</button></div><div class="dias" id="dias"></div><p class="clave"><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 14C38 36 62 64 88 87M87 12C64 36 35 62 13 88"/></svg>Ocupado</span><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 14C38 36 62 64 88 87"/></svg>Queda un turno</span></p><p class="nota">Toca un día para tacharlo. Tócalo otra vez para dejarlo libre.</p><p class="nota" id="guarda"></p></div>
+</form>
+<div class="fijo"><a class="boton" id="wa" target="_blank" rel="noopener">Mandar los días libres</a><button class="boton claro" type="button" id="copia" aria-label="Copiar el enlace">Copiar</button><p id="dicho" role="status" hidden></p></div>
+<section><h2>Para tu estado o Instagram</h2><p>Los próximos fines de semana con sitio:</p><p class="texto" id="texto"></p><button class="boton claro" type="button" id="copia2">Copiar el texto</button></section>
+<section><h2>¿Se han borrado los días?</h2><p>Los días se guardan en este móvil. Si lo cambias o se borran, pega aquí el último enlace que mandaste y vuelven.</p><div class="campo" style="margin:.8rem 0"><label class="etq" for="pega">Enlace</label><input id="pega" inputmode="url" autocomplete="off"><p class="error" id="error-pega" hidden></p></div><button class="boton claro" type="button" id="recupera">Recuperar los días</button></section>
+</div>
+<footer>Muestra preparada para enseñársela a Gomiballs Park. No es su página oficial. Precios y horarios sacados de su web. Los días ocupados son inventados.</footer>
+</main>
+<noscript><p style="padding:1rem;text-align:center">Para usar esta página, activa JavaScript en el navegador.</p></noscript>
+<script>
+const D = {"nombre":"Gomiballs Park","tipo":"parque de bolas en Elche","tel":"","muestra":"Precios y horarios sacados de su web. Los días ocupados son inventados.","confirma":true,"url":"https://ethandylan520-gif.github.io/fechas-gomiballs/","turnos":[{"n":"Mañana"},{"n":"Tarde"}],"opciones":[{"n":"Mañana","de":"10:00","a":"14:00","usa":[0],"precios":[{"dias":[6,0],"e":100}]},{"n":"Tarde","de":"16:00","a":"21:00","usa":[1],"precios":[{"dias":[1,2,3,4],"e":90},{"dias":[5,6,0],"e":120}]},{"n":"Todo el día","de":"10:00","a":"21:00","usa":[0,1],"precios":[{"dias":[5,6,0],"e":200}]}],"porQue":"por el local","fiestas":["Cumpleaños infantil","Otra celebración"],"salas":[],"extras":[],"antelacion":1,"cierra":[],"llenos":[],"variado":true};
+
+const $ = id => document.getElementById(id), f = $('f'), n1 = x => +x.toFixed(1);
+const esc = s => s.replace(/[&<>"]/g, x => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[x]));
+const rgb = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16));
+const mezcla = (a, b, t) => { const A = rgb(a), B = rgb(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * t).toString(16).padStart(2, '0')).join(''); };
+const elegido = n => +(f.querySelector('[name=' + n + ']:checked') || { value: 0 }).value, v = id => $(id).value.trim();
+const extras = () => [...f.querySelectorAll('[name=extra]:checked')].map(x => D.extras.find(y => y.id === x.value));
+const suma = (...a) => a.flat().reduce((t, x) => t + (x && x.e || 0), 0), min1 = s => s.charAt(0).toLowerCase() + s.slice(1);
+const dos = n => String(n).padStart(2, '0'), iso = d => d.getFullYear() + '-' + dos(d.getMonth() + 1) + '-' + dos(d.getDate()), DIAS = ['domingos', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábados'];
+const fecha = t => { const [a, m, d] = t.split('-').map(Number); return new Date(a, m - 1, d); }, bonita = t => fecha(t).toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' }).replace(',', '');
+const min = new Date(); min.setDate(min.getDate() + D.antelacion);
+const fallaDia = t => { if (!t) return 'Elige el día.'; if (t < iso(min)) return 'Es muy pronto. El primer día posible es el ' + bonita(iso(min)) + '.'; const n = fecha(t).getDay(); if (D.cierra.includes(n) && !(D.abre || []).includes(t)) return 'Los ' + DIAS[n] + ' está cerrado. Elige otro día.'; if ((D.sinTarde || []).includes(n) && elegido('hora') === 1) return 'Los ' + DIAS[n] + ' por la tarde está cerrado. Elige la mañana u otro día.'; if (D.llenos.includes(t)) return 'Ese día ya está completo. Elige otro.'; return ''; };
+const avisa = (id, t) => { const c = $(id); c.setAttribute('aria-invalid', !!t); const p = $('error-' + id); p.hidden = !t; p.textContent = t; if (t) c.setAttribute('aria-describedby', 'error-' + id); return !t; };
+function arranca() {
+  f.addEventListener('input', ev => { if (ev.target.id && $('error-' + ev.target.id)) avisa(ev.target.id, ''); if (ev.target.name === 'hora' && v('dia')) avisa('dia', fallaDia(v('dia'))); pinta(); });
+  f.addEventListener('submit', ev => {
+    ev.preventDefault(); const s = estado(), mal = fallos(s).filter(([i, t]) => !avisa(i, t));
+    if (mal.length) return $(mal[0][0]).focus();
+    const t = mensaje(s).filter(x => x === '' || x).join('\n'); $('globo').innerHTML = esc(t).replace(/\*([^*\n]+:)\*/g, '<b>$1</b>');
+    $('wa').href = 'https://wa.me/' + (D.tel ? '34' + D.tel : '') + '?text=' + encodeURIComponent(t); $('listo').showModal();
+  });
+  if ($('dia').type === 'date') $('dia').addEventListener('change', () => avisa('dia', fallaDia(v('dia'))));
+  $('volver').addEventListener('click', () => $('listo').close());
+  pinta();
+}
+const T = D.turnos.length, S = Math.max(1, D.salas.length), TODO = (1 << T) - 1, X1 = 'M12 14C38 36 62 64 88 87', X2 = 'M87 12C64 36 35 62 13 88';
+const ABC = 'abcdefghijklmnopqrstuvwxyz234567', CERO = Date.UTC(2026, 0, 1) / 864e5;
+const num = t => { const [a, m, d] = t.split('-').map(Number); return Date.UTC(a, m - 1, d) / 864e5 - CERO; }, deNum = n => new Date((n + CERO) * 864e5).toISOString().slice(0, 10), hoy = () => iso(new Date());
+const prueba = s => { let h = 7 + T * 10 + S; for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 1024; return ABC[h >> 5] + ABC[h & 31]; };
+// ocupados = { "2027-01-16": bits }, un bit por turno y sala
+function codigo(oc) {
+  const n0 = num(hoy()), k = T * S, fin = Math.max(-1, ...Object.keys(oc).filter(t => oc[t]).map(t => num(t) - n0)); let b = '', s = '';
+  for (let i = 0; i <= fin; i++) b += (oc[deNum(n0 + i)] || 0).toString(2).padStart(k, '0');
+  while (b.length % 5) b += '0'; for (let i = 0; i < b.length; i += 5) s += ABC[parseInt(b.slice(i, i + 5), 2)];
+  s = ABC[n0 >> 10 & 31] + ABC[n0 >> 5 & 31] + ABC[n0 & 31] + s; return prueba(s) + s;
+}
+function lee(c) {
+  if (!/^[a-z2-7]{5,}$/.test(c) || prueba(c.slice(2)) !== c.slice(0, 2)) return null;
+  const v = [...c.slice(2)].map(x => ABC.indexOf(x)), n0 = v[0] * 1024 + v[1] * 32 + v[2], b = v.slice(3).map(x => x.toString(2).padStart(5, '0')).join(''), oc = {}, k = T * S;
+  for (let i = 0; (i + 1) * k <= b.length; i++) { const x = parseInt(b.slice(i * k, (i + 1) * k), 2); if (x) oc[deNum(n0 + i)] = x; }
+  return { dia: deNum(n0), oc };
+}
+const bits = (oc, t, sala) => (oc[t] || 0) >> (sala * T) & TODO;
+const alto = t => festivo(t) || D.visperas && festivo(deNum(num(t) + 1));
+const precio = (t, o = D.opciones[0]) => ((alto(t) && o.precios.find(p => p.festivo) || o.precios.find(p => p.dias.includes(fecha(t).getDay()))) || {}).e;
+const cabeEn = (oc, t, s, o) => precio(t, o) !== undefined && !o.usa.some(k => bits(oc, t, s) >> k & 1);
+// 0 libre, 1 queda algo, 2 ocupado, -1 ese día no se alquila
+const como = (oc, t, s) => { const hay = D.opciones.filter(o => precio(t, o) !== undefined); if (!hay.length) return -1; const n = hay.filter(o => cabeEn(oc, t, s, o)).length; return n === hay.length ? 0 : n ? 1 : 2; };
+// días ocupados inventados, para enseñarlo
+function inventa() { const oc = {}, n0 = num(hoy()); for (let i = 0; i < 170; i++) { const t = deNum(n0 + i), d = fecha(t), w = d.getDay(); if (D.cierra.includes(w)) continue; let x = 0; for (let s = 0; s < S; s++) { const k = (d.getDate() * 9 + d.getMonth() * 3 + s * 4 + w) % 10, f = w % 6 === 0; const medio = i => T > 1 ? 1 << i : 0, b = f ? (k < 3 ? TODO : k < 6 ? medio(k % 2) : 0) : w === 5 && k < 4 ? medio(1) : k === 9 ? TODO : 0; x |= b << (s * T); } if (x) oc[t] = x; } return oc; }
+// festivos nacionales (con el Viernes Santo de cada año)
+const santo = a => { const g = a % 19, c = a / 100 | 0, h = (c - (c / 4 | 0) - ((8 * c + 13) / 25 | 0) + 19 * g + 15) % 30, i = h - (h / 28 | 0) * (1 - (29 / (h + 1) | 0) * ((21 - g) / 11 | 0)), j = (a + (a / 4 | 0) + i + 2 - c + (c / 4 | 0)) % 7, l = i - j, m = 3 + ((l + 40) / 44 | 0); return iso(new Date(a, m - 1, l + 28 - 31 * (m / 4 | 0) - 2)); };
+const festivo = t => ['01-01', '01-06', '05-01', '08-15', '10-12', '11-01', '12-06', '12-08', '12-25'].includes(t.slice(5)) || t === santo(+t.slice(0, 4)) || (D.festivos || []).includes(t);
+let mes = null;
+const primero = () => { const d = new Date(); d.setDate(d.getDate() + 1); return new Date(d.getFullYear(), d.getMonth(), 1); }, ultimo = () => new Date(new Date().getFullYear(), new Date().getMonth() + 11, 1);
+function calendario(mira) {
+  mes ??= primero(); $('mes').textContent = mes.toLocaleDateString('es-ES', { month: 'long', year: 'numeric' }).replace(' de ', ' '); $('antes').disabled = mes <= primero(); $('despues').disabled = mes >= ultimo();
+  const n = new Date(mes.getFullYear(), mes.getMonth() + 1, 0).getDate();
+  $('dias').innerHTML = ['L', 'M', 'X', 'J', 'V', 'S', 'D'].map(x => '<abbr>' + x + '</abbr>').join('') + '<span></span>'.repeat((mes.getDay() + 6) % 7) + Array.from({ length: n }, (_, i) => {
+    const d = new Date(mes.getFullYear(), mes.getMonth(), i + 1), t = iso(d), c = mira(t, d), rojo = d.getDay() === 0 || festivo(t);
+    return '<button type="button" data-d="' + t + '" class="' + (c.no ? 'no' : (c.b === 2 ? 'lleno' : '') + (rojo ? ' fiesta' : '')) + '"' + (c.no || c.quieto ? ' disabled' : '') + ' aria-pressed="' + !!c.marca + '" aria-label="' + (i + 1) + (c.no ? ', no se puede' : c.b === 2 ? ', ocupado' : c.b ? ', ocupado en parte' : ', libre') + '">' + (i + 1) + (c.b && !c.no ? '<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" style="stroke-width:3.500px" d="' + (c.b === 2 ? X1 + X2 : X1) + '"/></svg>' : '') + '</button>'; }).join('');
+}
+const pasa = (n, hecho) => { mes = new Date(mes.getFullYear(), mes.getMonth() + n, 1); hecho(); };
+const LLAVE = 'fechas ' + D.url, sala = () => D.salas.length ? elegido('sala') : 0; let OC = null, puede = true;
+try { OC = JSON.parse(localStorage.getItem(LLAVE)); localStorage.setItem(LLAVE + ' prueba', '1'); localStorage.removeItem(LLAVE + ' prueba'); } catch { puede = false; }
+if (!OC || typeof OC !== 'object') OC = D.ejemplo || D.muestra ? inventa() : {};
+const enlace = () => new URL('../', location.href.split('#')[0]).href.replace(/index\.html$/, '') + '#' + codigo(OC);
+const semanas = () => { const l = []; let grupo = ''; for (let i = 0, n = 0; i < 84 && n < 8; i++) { const t = deNum(num(hoy()) + i), d = fecha(t); if (d.getDay() % 6 || D.cierra.includes(d.getDay()) || t < iso(min)) continue; const q = Array.from({ length: S }, (_, s) => { const l = D.opciones.filter(o => o.usa.length === 1 && cabeEn(OC, t, s, o)).map(o => min1(o.n)); return como(OC, t, s) < 0 || como(OC, t, s) === 2 ? null : (D.salas.length ? min1(D.salas[s].n) : '') + (T > 1 && l.length ? (l.length === 1 ? 'solo ' : '') + l.join(' o ') : ''); }).filter(x => x !== null); if (!q.length) continue; n++; const m = d.toLocaleDateString('es-ES', { month: 'long' }); if (m !== grupo) { l.push((l.length ? '\n' : '') + m.charAt(0).toUpperCase() + m.slice(1)); grupo = m; } l.push(d.toLocaleDateString('es-ES', { weekday: 'long' }).replace(/^./, x => x.toUpperCase()) + ' ' + d.getDate() + (q.join('') ? ': ' + q.join(' y ') : '')); } return l.length ? 'Días libres en ' + D.nombre + '\n\n' + l.join('\n') + '\n\nEscríbenos y pide el tuyo.' : ''; };
+function pinta() {
+  const h = hoy(); for (const t in OC) if (t < h || !OC[t]) delete OC[t];
+  calendario(t => t < h || D.cierra.includes(fecha(t).getDay()) || como(OC, t, sala()) < 0 ? { no: 1 } : { b: como(OC, t, sala()) });
+  $('wa').href = 'https://wa.me/?text=' + encodeURIComponent('¡Hola! Aquí tienes los días libres de ' + D.nombre + '. Toca el que te vaya bien y mándanos la petición:\n' + enlace());
+  const s = semanas(); $('texto').textContent = s || 'No queda ningún fin de semana libre en los próximos tres meses.'; $('copia2').hidden = !s;
+  $('guarda').textContent = puede ? '' : 'Este navegador no deja guardar los días. Copia el enlace y pégalo abajo la próxima vez.'; $('guarda').hidden = puede;
+}
+const guarda = () => { try { localStorage.setItem(LLAVE, JSON.stringify(OC)); } catch { puede = false; } };
+const dice = t => { $('dicho').hidden = false; $('dicho').textContent = t; clearTimeout(dice.r); dice.r = setTimeout(() => { $('dicho').hidden = true; }, 3500); };
+const copia = async (t, bien) => { try { await navigator.clipboard.writeText(t); } catch { const a = document.createElement('textarea'); a.value = t; document.body.append(a); a.select(); const ok = document.execCommand('copy'); a.remove(); if (!ok) return dice('No se ha podido copiar.'); } dice(bien); };
+$('dias').addEventListener('click', ev => { const b = ev.target.closest('[data-d]'); if (!b || b.disabled) return; const t = b.dataset.d, q = T > 1 ? elegido('que') : 0, m = (q ? 1 << q - 1 : TODO) << (sala() * T); OC[t] = ((OC[t] || 0) & m) === m ? OC[t] & ~m : (OC[t] || 0) | m; guarda(); pinta(); const n = $('dias').querySelector('[data-d="' + t + '"]'); n && n.focus({ preventScroll: true }); });
+f.addEventListener('change', pinta); $('antes').onclick = () => pasa(-1, pinta); $('despues').onclick = () => pasa(1, pinta);
+$('copia').onclick = () => copia(enlace(), 'Enlace copiado.'); $('copia2').onclick = () => copia($('texto').textContent, 'Texto copiado.');
+$('recupera').onclick = () => { const m = $('pega').value.match(/#([a-z2-7]+)/), r = m && lee(m[1]); if (!avisa('pega', r ? '' : 'Ese enlace no vale. Copia entero el último que mandaste.')) return $('pega').focus(); OC = r.oc; guarda(); $('pega').value = ''; pinta(); dice('Días recuperados.'); };
+pinta();
+</script>
+</body>
+</html>
